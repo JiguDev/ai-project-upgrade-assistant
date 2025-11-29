@@ -1,0 +1,40 @@
+# Core ML / Deep Learning
+torch==2.5.1+cu121
+torchaudio==2.5.1+cu121
+torchvision==0.20.1+cu121
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# Hugging Face Stack
+transformers==4.46.3
+datasets==3.0.2
+huggingface_hub==0.26.2
+peft==0.13.2
+accelerate==1.1.1
+bitsandbytes==0.43.1
+
+# Data Handling & Utilities
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.5.2
+tqdm==4.67.1
+
+# Optional but Recommended
+sentencepiece==0.2.0
+protobuf==5.28.3
+fsspec==2024.9.0
+aiohttp==3.10.10
+requests==2.32.3
+pyarrow==17.0.0
+
+# Visualization & Notebook Support
+matplotlib==3.9.2
+notebook==7.2.2
+jupyterlab==4.2.5
+ipykernel==6.29.5
+
+# Logging and System
+colorama==0.4.6
+filelock==3.20.0
+packaging==25.0
+
+torchviz==0.0.3
